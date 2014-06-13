@@ -86,6 +86,10 @@ duoshuo:
   enable: false        
   short_name: 
 
+disqus: 
+  enable: false
+  short_name: 
+
 #### Share button
 jiathis:
   enable: false  
@@ -125,7 +129,8 @@ google_cse:
 - fancybox: 默认关闭，如果你使用 Hexo 经常发表 Gallery 类型的文章，那么请设置为`true`。
 - totop：右下角`返回顶部`按钮，默认关闭。
 - author: 作者信息，建议尽量填写完整。其中`tsina`是你的新浪微博ID，不同于用户名或微博主页地址。启用这个属性后，其他用户在微博上分享你文章的同时会自动@你。
-- duoshuo: [多说](http://duoshuo.com/)评论系统。在大陆地区更好用的评论系统，如果你想更换为`disqus`请参考默认主题后自行修改，支持 pull request！
+- duoshuo: [多说](http://duoshuo.com/)评论系统。在大陆地区更好用的评论系统。
+- disqus: [disqus](http://disqus.com/)评论系统。国际上更广泛使用的评论系统。设置博客根目录下的`_config.yml`文件中的`disqus_shortname`同样也能开启该功能。
 - jiathis: [加网](http://www.jiathis.com/)分享系统。默认关闭，因为主题已经内置了原生的分享功能。
 - google_analytics: Google Analytics追踪代码。请注意：**Google Analytics已经升级到了Universal Analytics。请先前往后台升级你的Google Analytics版本后再启用追踪代码** 更多信息请[点击这里](https://developers.google.com/analytics/devguides/collection/upgrade/?hl=zh_CN)了解。
 - google_cse: Google自定义搜索。如果开启自定义搜索需要先登录 [Google CSE](https://www.google.com/cse/)，配置好你的站点，并获得此自定义搜索的ID。此外你需要在博客目录下的`source`文件夹中建立`search`文件夹并包含一个`index.md`文件。内容为：
