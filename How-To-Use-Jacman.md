@@ -120,7 +120,7 @@ google_cse:
 
 	因为主题中已经内置了这两个页面的模板，所以他们会被正确的解析出来。
 
-- widgets: 提供了6种小工具。
+- widgets: 提供了7种小工具。包括标签、标签云、分类、归档、RSS、友情链接、微博秀。
 - rss：请填写你博客的 RSS 地址。
 - imglogo: 建议启用图片`logo`，格式建议为`.svg`或`.png`格式。同时建议提供配套的 favicon 以及在苹果设备上的图标（背景不要透明）。
 - author_img_enable: 是否显示底部的作者头像。主题支持头像使用`dataURI`格式，若使用请修改`dataURI`的值为`true`并在下面的`author_img_data`后填上图片的值，确保它是一行而且被引号包住如果还是想用传统的`jpg`格式那么就把图片路径放在`author_img`后，同时把`dataURI`设置成`false`。
