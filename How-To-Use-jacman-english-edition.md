@@ -1,4 +1,4 @@
-Jacman is a flat and responsive design theme based on [Pacman][1].[Wuchong][2], The author of Jacman theme.has added some useful features in it.and change some color,layout and demo.
+Jacman is a flat and responsive design theme based on [Pacman][1].[Wuchong][2], The author of Jacman theme.has added some useful features in it.and modified some colors,layout and display.
 
 # Install Guide
 
