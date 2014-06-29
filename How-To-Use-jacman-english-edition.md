@@ -8,13 +8,22 @@ Jacman is a flat and responsive design theme based on [Pacman][1].[Wuchong][2], 
 $ git clone https://github.com/wuchong/jacman.git themes/jacman
 ```
 
-To get a better look,Jacman depends on Hexo 2.5 or newer.Please upgrade your hexo before you enable this theme.
+To get a better look,Jacman depends on Hexo 2.5 and above.Please upgrade your hexo before you enable this theme.
 
-## Enable Theme
+## Enable
 
+Modify `theme` setting in blog folder `_config.yml` to `jacman`.
 
+## Update
 
+```
+cd themes/jacman
+git pull
+```
 
+please backup your `_config.yml` file before update.
+
+# Configuration guide
 
 
 
