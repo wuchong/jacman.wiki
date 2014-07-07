@@ -140,6 +140,9 @@ google_cse:
 	title: search
 	---
 	```
+- 建立自我介绍页面。首先在主目录找到_config.yml,打开找到url添加about_dir: about到这个板块。
+然后在`/source`里面建立about文件夹。在about文件夹里建立index.md。编辑index.md就和发布其他的文章一样，格式都一样。
+
 
 #鸣谢
 [Pacman](https://github.com/A-limon/pacman)
