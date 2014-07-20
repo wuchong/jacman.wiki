@@ -25,7 +25,7 @@ please backup your `_config.yml` file before update.
 
 # Configuration guide
 
-jacman theme provides many configuration properties.And the configuration file(_config.yml) located in the root directory of the jacman.
+jacman theme provides many configuration properties.And the configuration file`_config.yml` located in the root directory of the jacman.
 
 ## Property
 
