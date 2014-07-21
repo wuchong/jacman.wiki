@@ -142,7 +142,7 @@ google_cse:
 	```
 - 建立自我介绍页面。首先在主目录找到_config.yml,打开找到url添加about_dir: about到这个板块。
 然后在`/source`里面建立about文件夹。在about文件夹里建立index.md。编辑index.md就和发布其他的文章一样，格式都一样。
-
+- 写LaTex数学公式。首先在文章文件的开头，加上`mathjax: true`，即可在文中写 LaTex 公式。
 
 #鸣谢
 [Pacman](https://github.com/A-limon/pacman)
