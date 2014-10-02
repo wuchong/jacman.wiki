@@ -8,4 +8,4 @@ Are you using Jacman? Enter your site here!
 - [heamon7's Utopia](http://heamon7.com)
 - [PegasusWang's Blog](http://ningning.today)
 - [Just Do IT](http://printf.me)
-- [Vigorass's Blog(青劲草)](http://caoqq.net)
+- [Vigorass's Blog(青劲草)](http://www.caoqq.net)
