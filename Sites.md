@@ -11,3 +11,4 @@ Are you using Jacman? Enter your site here!
 - [青劲草](http://www.caoqq.net)
 - [Vigorass](http://cscao.com)
 - [MoqiZhan](http://moqizhan.com)
+- [Think Differently](http://blog.think-diff.me/)
