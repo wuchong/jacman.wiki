@@ -1,15 +1,16 @@
 Are you using Jacman? Enter your site here!
 
-- [Jark's Blog](http://wuchong.me)
-- [ibrother](http://ibrother.github.io)
-- [PhiloSky's Blog](http://philosky.ml/)
-- [hiluSdream](http://hiluluke.cn)
-- [Melface](http://blog.melface.tk)
-- [heamon7's Utopia](http://heamon7.com)
-- [PegasusWang's Blog](http://ningning.today)
-- [Just Do IT](http://printf.me)
-- [青劲草](http://www.caoqq.net)
-- [Vigorass](http://cscao.com)
-- [MoqiZhan](http://moqizhan.com)
-- [Think Differently](http://blog.think-diff.me/)
-- [ylf](http://wangyangyang.gitcafe.com)
+- [Jacman Theme](http://wuchong.me/jacman) - The demo site of Jacman Theme
+- [Jark's Blog](http://wuchong.me) - The author's blog of Jacman
+- ~~[ibrother](http://ibrother.github.io)~~
+- [PhiloSky's Blog](http://philosky.ml/) - Personal blog
+- [hiluSdream](http://hiluluke.cn) - 梦想是无所谓无的，无所谓有的
+- [Melface](http://melface.tk) - Personal blog
+- [heamon7's Utopia](http://heamon7.com) - 修行绝尘，悟道涉俗
+- [PegasusWang's Blog](http://ningning.today) - 你的问题主要在于读书不多而想得太多
+- ~~[Just Do IT](http://printf.me)~~
+- [青劲草](http://www.caoqq.net) - 学会记录成长点滴
+- [Vigorass](http://cscao.com) - Learn to record dripping growth
+- [MoqiZhan](http://moqizhan.com) - 人生就是不停的战斗
+- [Think Differently](http://think-diff.me/) - If You Can Think Differently, You Can Act Differently.
+- [ylf](http://wangyangyang.gitcafe.com) - 王洋洋
