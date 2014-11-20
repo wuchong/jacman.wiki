@@ -1,5 +1,4 @@
 Welcome to the Jacman wiki!
 
-- [How To Use Jacman(zh)](https://github.com/wuchong/jacman/wiki/How-To-Use-Jacman-(%E4%B8%AD%E6%96%87))
-- [How To Use Jacman(en)](https://github.com/wuchong/jacman/wiki/How-To-Use-Jacman-(en))
+- [如何使用 Jacman 主题](http://wuchong.me/jacman)
 - [Sites](https://github.com/wuchong/jacman/wiki/Sites)
