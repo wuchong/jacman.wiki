@@ -14,3 +14,4 @@ Are you using Jacman? Enter your site here!
 - [MoqiZhan](http://moqizhan.com) - 人生就是不停的战斗
 - [Think Differently](http://think-diff.me/) - If You Can Think Differently, You Can Act Differently.
 - [ylf](http://wangyangyang.gitcafe.com) - 王洋洋
+- [keychar](http://keychar.com) - A technology blog, design & programming.
