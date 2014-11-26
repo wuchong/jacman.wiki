@@ -16,3 +16,4 @@ Are you using Jacman? Enter your site here!
 - [ylf](http://wangyangyang.gitcafe.com) - 王洋洋
 - [keychar](http://keychar.com) - A technology blog, design & programming.
 - [peng的博客](http://chenpengdsp.com) - 人生就是不停的战斗
+- [More and More](http://aeesky.github.io) -刚起步：）
