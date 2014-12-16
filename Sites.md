@@ -18,3 +18,4 @@ Are you using Jacman? Enter your site here!
 - [peng的博客](http://chenpengdsp.com) - 人生就是不停的战斗
 - [More and More](http://aeesky.github.io) -刚起步：）
 - [好久不见](http://dpast.org) - Julian Zhu
+- [keke2014's blog](http://jukezhang.com/) - Stay hungry, stay foolish - Steve Jobs
