@@ -21,3 +21,4 @@ Are you using Jacman? Enter your site here!
 - [keke2014's blog](http://jukezhang.com/) - Stay hungry, stay foolish - Steve Jobs
 - [Eurry's Blog](http://www.eurry.net) - 不积跬步，无以至千里；不积小流，无以成江海。
 - [sencle's blog](http://isencle.com) -just do it
+- [Oxymoron's Blog](http://ioxymoron.me) - Let's start from here.
