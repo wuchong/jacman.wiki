@@ -22,3 +22,4 @@ Are you using Jacman? Enter your site here!
 - [Eurry's Blog](http://www.eurry.net) - 不积跬步，无以至千里；不积小流，无以成江海。
 - [sencle's blog](http://isencle.com) -just do it
 - [Oxymoron's Blog](http://ioxymoron.me) - Let's start from here.
+- [HelloDog](http://wsgzao.github.io) - Keep Clam and Carry On
