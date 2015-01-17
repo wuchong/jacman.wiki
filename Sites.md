@@ -19,7 +19,7 @@ Are you using Jacman? Enter your site here!
 - [More and More](http://aeesky.github.io) -刚起步：）
 - [好久不见](http://dpast.org) - Julian Zhu
 - [keke2014's blog](http://jukezhang.com/) - Stay hungry, stay foolish - Steve Jobs
-- [Eurry's Blog](http://www.eurry.net) - 不积跬步，无以至千里；不积小流，无以成江海。
+- [Eurry](http://www.eurry.net) - Eurry's Blog.
 - [sencle's blog](http://isencle.com) -just do it
 - [Oxymoron's Blog](http://ioxymoron.me) - Let's start from here.
 - [HelloDog](http://wsgzao.github.io) - Keep Clam and Carry On
