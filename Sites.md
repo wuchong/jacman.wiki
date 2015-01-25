@@ -24,3 +24,4 @@ Are you using Jacman? Enter your site here!
 - [Oxymoron's Blog](http://ioxymoron.me) - Let's start from here.
 - [HelloDog](http://wsgzao.github.io) - Keep Clam and Carry On
 - [屠城｜屠夫9441的博客](http://haomwei.com) - 苟全性命于乱世，不求闻达于诸侯。
+- [Ice He. 何志遠](http://icehe.github.io/) - Less is more. 寧靜致遠。
