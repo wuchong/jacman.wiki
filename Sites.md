@@ -26,4 +26,4 @@ Are you using Jacman? Enter your site here!
 - [屠城｜屠夫9441的博客](http://haomwei.com) - 苟全性命于乱世，不求闻达于诸侯。
 - [Ice He. 何志遠](http://icehe.github.io/) - Less is more. 寧靜致遠。
 - [prokitty，侏罗纪公园](http://www.prokitty.com) -Belive yourself,belive Cherry.
-- [Ceclinux](ceclinux.org) - Arch is the best
+- [Ceclinux](http://ceclinux.org) - Arch is the best
