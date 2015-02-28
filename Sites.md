@@ -2,6 +2,7 @@ Are you using Jacman? Enter your site here!
 
 - [Jacman Theme](http://wuchong.me/jacman) - The demo site of Jacman Theme
 - [Jark's Blog](http://wuchong.me) - The author's blog of Jacman
+- [阿杜个人博客](http://ralphadu.com) - 阿杜个人博客
 - ~~[ibrother](http://ibrother.github.io)~~
 - [PhiloSky's Blog](http://philosky.ml/) - Personal blog
 - [hiluSdream](http://hiluluke.cn) - 梦想是无所谓无的，无所谓有的
