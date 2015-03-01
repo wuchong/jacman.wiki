@@ -28,3 +28,4 @@ Are you using Jacman? Enter your site here!
 - [Ice He. 何志遠](http://icehe.github.io/) - Less is more. 寧靜致遠。
 - [prokitty，侏罗纪公园](http://www.prokitty.com) -Belive yourself,belive Cherry.
 - [Ceclinux](http://ceclinux.org) - Arch is the best
+- [BruceGe's blog](http://brucege.com) - Start Blogging
