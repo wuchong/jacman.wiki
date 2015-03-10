@@ -29,4 +29,4 @@ Are you using Jacman? Enter your site here!
 - [prokitty，侏罗纪公园](http://www.prokitty.com) -Belive yourself,belive Cherry.
 - [Ceclinux](http://ceclinux.org) - Arch is the best
 - [BruceGe's blog](http://brucege.com) - Start Blogging
--[Yangxiaolei's blog](http://yangxiaolei.me) - 让知识成为信仰，让优秀成为习惯
+- [Yangxiaolei's blog](http://yangxiaolei.me) - 让知识成为信仰，让优秀成为习惯
