@@ -32,3 +32,4 @@ Are you using Jacman? Enter your site here!
 - [BruceGe's blog](http://brucege.com) - Start Blogging
 - [Yangxiaolei's blog](http://yangxiaolei.me) - 让知识成为信仰，让优秀成为习惯
 - [CC's blog](http://ccloveyou.org) - CC
+- [TadGuo's pages](http://watermeion.github.io) - More is different.
