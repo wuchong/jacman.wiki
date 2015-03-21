@@ -34,4 +34,3 @@ Are you using Jacman? Enter your site here!
 - [CC's blog](http://ccloveyou.org) - CC
 - [TadGuo's pages](http://watermeion.github.io) - More is different.
 - [Cpacm's blog](http://www.cpacm.net) - Cpacm's blog.
-- [HelloDog](http://wsgzao.github.io) - Keep Calm and Carry On.
