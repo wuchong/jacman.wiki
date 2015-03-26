@@ -35,3 +35,4 @@ Are you using Jacman? Enter your site here!
 - [TadGuo's pages](http://watermeion.github.io) - More is different.
 - [Cpacm's blog](http://www.cpacm.net) - Cpacm's blog.
 - [gdqyn's blog](http://gdqyn.me) - gdqyn's blog.
+- [吕旭的学习笔记](http://lvxu.me) - 汽车、网络和生活。
