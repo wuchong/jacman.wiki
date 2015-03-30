@@ -37,4 +37,4 @@ Are you using Jacman? Enter your site here!
 - [gdqyn's blog](http://gdqyn.me) - gdqyn's blog.
 - [吕旭的学习笔记](http://lvxu.me) - 汽车、网络和生活。
 - [enjoyhot](http://enjoyhot.top) - All things come to those who wait.
-- [idhyt's blog](blog.idhyt.xyz) - idhyt's blog
+- [idhyt's blog](http://blog.idhyt.xyz) - idhyt's blog
