@@ -39,3 +39,4 @@ Are you using Jacman? Enter your site here!
 - [enjoyhot](http://enjoyhot.top) - All things come to those who wait.
 - [idhyt's blog](http://blog.idhyt.xyz) - idhyt's blog
 - [Anotherhome Coding Branch](http://diygod.github.io/) - Anotherhome的分站.
+- [夜猫阿罗哈](http://www.catxn.net) - 三角猫的个人博客
