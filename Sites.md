@@ -1,5 +1,5 @@
 Are you using Jacman? Enter your site here!
-
+- [Only Gödel](http://kurtpan94.github.io/) - KurtPan94's new blog.
 - [Jacman Theme](http://wuchong.me/jacman) - The demo site of Jacman Theme
 - [Jark's Blog](http://wuchong.me) - The author's blog of Jacman
 - [阿杜个人博客](http://ralphadu.com) - 阿杜个人博客
