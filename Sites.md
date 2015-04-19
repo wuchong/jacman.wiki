@@ -41,3 +41,4 @@ Are you using Jacman? Enter your site here!
 - [Anotherhome Coding Branch](http://diygod.github.io/) - Anotherhome的分站.
 - [夜猫阿罗哈](http://www.catxn.net) - 三角猫的个人博客
 - [Frank Fan's Blog](http://fy98.com) - Frank Fan's Blog
+- [StudioTang' blog](http://studiotang.github.io/) - StudioTang' blog
