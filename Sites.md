@@ -42,4 +42,4 @@ Are you using Jacman? Enter your site here!
 - [夜猫阿罗哈](http://www.catxn.net) - 三角猫的个人博客
 - [Frank Fan's Blog](http://fy98.com) - Frank Fan's Blog
 - [StudioTang' blog](http://studiotang.github.io/) - StudioTang' blog
-- [齐涛-道长的博客](https://qitaos.github.ios/) - 齐涛-道长的博客
+- [齐涛-道长的博客](https://qitaos.github.io/) - 齐涛-道长的博客
