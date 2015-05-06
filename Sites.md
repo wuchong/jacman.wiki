@@ -37,7 +37,7 @@ Are you using Jacman? Enter your site here!
 - [gdqyn's blog](http://gdqyn.me) - gdqyn's blog.
 - [吕旭的学习笔记](http://lvxu.me) - 汽车、网络和生活。
 - [enjoyhot](http://enjoyhot.top) - All things come to those who wait.
-- [idhyt's blog](http://blog.idhyt.xyz) - idhyt's blog
+- [idhyt's blog](http://jmblog.idhyt.xyz) - idhyt's blog
 - [Anotherhome Coding Branch](http://diygod.github.io/) - Anotherhome的分站.
 - [夜猫阿罗哈](http://www.catxn.net) - 三角猫的个人博客
 - [Frank Fan's Blog](http://fy98.com) - Frank Fan's Blog
