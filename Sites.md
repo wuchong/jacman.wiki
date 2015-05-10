@@ -46,3 +46,4 @@ Are you using Jacman? Enter your site here!
 - [齐涛-道长的博客](https://qitaos.github.io/) - 齐涛-道长的博客
 - [tsuinte.ru | 双马尾的博客](http://tsuinte.ru/) - このツインテールに、夢と願いを込めるんだ
 - [CaoDan's Blog](blog.linuxtoy.cn) - 曹丹的博客
+- [Wilbeibi's Blog](http://wilbeibi.com/) - Wilbeibi的博客
