@@ -47,3 +47,4 @@ Are you using Jacman? Enter your site here!
 - [tsuinte.ru | 双马尾的博客](http://tsuinte.ru/) - このツインテールに、夢と願いを込めるんだ
 - [CaoDan's Blog](http://blog.linuxtoy.cn) - 曹丹的博客
 - [Wilbeibi's Blog](http://wilbeibi.com/) - Wilbeibi的博客
+- [随遇而安](http://swust-xiaoj.github.io/) - Accompany
