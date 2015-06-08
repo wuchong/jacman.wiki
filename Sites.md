@@ -48,3 +48,4 @@ Are you using Jacman? Enter your site here!
 - [CaoDan's Blog](http://blog.linuxtoy.cn) - 曹丹的博客
 - [Wilbeibi's Blog](http://wilbeibi.com/) - Wilbeibi的博客
 - [随遇而安](http://swust-xiaoj.github.io/) - Accompany
+- [John white' blog](https://johnwhite-leaf.github.io/) - Know Yourself. Ceaseless Selfimprovement.
