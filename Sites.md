@@ -49,4 +49,4 @@ Are you using Jacman? Enter your site here!
 - [Wilbeibi's Blog](http://wilbeibi.com/) - Wilbeibi的博客
 - [随遇而安](http://swust-xiaoj.github.io/) - Accompany
 - [John white's blog](https://johnwhite-leaf.github.io/) - Know Yourself. Ceaseless Selfimprovement.
-- [blu10ph's Blog](https://www.blu10ph.cn/) - blu10ph的博客
+- [blu10ph's Blog](http://www.blu10ph.cn/) - blu10ph的博客
