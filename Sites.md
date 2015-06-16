@@ -51,3 +51,4 @@ Are you using Jacman? Enter your site here!
 - [John white's blog](https://johnwhite-leaf.github.io/) - Know Yourself. Ceaseless Selfimprovement.
 - [blu10ph's Blog](http://www.blu10ph.cn/) - blu10ph的博客
 - [IT草根-代码馆](http://codepub.cn) - 志不强者智不达，言不信者行不果。
+- [Henry Fong's Blog](http://heessf.github.io) - We Are Our Choices.
