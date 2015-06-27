@@ -52,3 +52,4 @@ Are you using Jacman? Enter your site here!
 - [blu10ph's Blog](http://www.blu10ph.cn/) - blu10ph的博客
 - [IT草根-代码馆](http://codepub.cn) - 志不强者智不达，言不信者行不果。
 - [Henry Fong's Blog](http://heessf.github.io) - We Are Our Choices.
+- [生如蚁，美如神](http://wangcaiyong.com/) - 既然选择了远方，便只顾风雨兼程。
