@@ -53,3 +53,4 @@ Are you using Jacman? Enter your site here!
 - [IT草根-代码馆](http://codepub.cn) - 志不强者智不达，言不信者行不果。
 - [Henry Fong's Blog](http://heessf.github.io) - We Are Our Choices.
 - [生如蚁，美如神](http://wangcaiyong.com/) - 既然选择了远方，便只顾风雨兼程。
+- [Yuan](http://luoyuan800.github.io/) - Luo Yuan 的技术积累
