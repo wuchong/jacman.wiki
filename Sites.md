@@ -15,6 +15,7 @@ Are you using Jacman? Enter your site here!
 - [Vigorass](http://cscao.com) - Learn to record dripping growth
 - [MoqiZhan](http://moqizhan.com) - 人生就是不停的战斗
 - [Think Differently](http://think-diff.me/) - If You Can Think Differently, You Can Act Differently.
+- [Noah's blog](http://www.noahgao.net) - 见证一个正在学习的不太文艺的独立开发者的不断努力
 - [ylf](http://wangyangyang.gitcafe.com) - 王洋洋
 - [Gevin's blog](http://blog.igevin.info/) - Stay hungry, stay foolish; Stop when you are perfect.
 - [keychar](http://keychar.com) - A technology blog, design & programming.
