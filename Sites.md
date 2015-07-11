@@ -55,3 +55,4 @@ Are you using Jacman? Enter your site here!
 - [Henry Fong's Blog](http://heessf.github.io) - We Are Our Choices.
 - [生如蚁，美如神](http://wangcaiyong.com/) - 既然选择了远方，便只顾风雨兼程。
 - [Yuan](http://luoyuan800.github.io/) - Luo Yuan 的技术积累
+- [APP开发者](http://www.aswifter.com/) - 分享Android/IOS/Swift开发和互联网内容
