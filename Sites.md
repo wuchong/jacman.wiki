@@ -5,7 +5,7 @@ Are you using Jacman? Enter your site here!
 - [Jark's Blog](http://wuchong.me) - The author's blog of Jacman
 - [阿杜个人博客](http://ralphadu.com) - 阿杜个人博客
 - ~~[ibrother](http://ibrother.github.io)~~
-- [PhiloSky's Blog](http://philosky.ml/) - Personal blog
+- [PhiloSky's Blog](http://philosky.gitcafe.io/) - Personal blog
 - [hiluSdream](http://hiluluke.cn) - 梦想是无所谓无的，无所谓有的
 - [Melface](http://melface.tk) - Personal blog
 - [heamon7's Utopia](http://heamon7.com) - 修行绝尘，悟道涉俗
