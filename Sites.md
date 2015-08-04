@@ -57,3 +57,4 @@ Are you using Jacman? Enter your site here!
 - [Yuan](http://luoyuan800.github.io/) - Luo Yuan 的技术积累
 - [APP开发者](http://www.aswifter.com/) - 分享Android/IOS/Swift开发和互联网内容
 - [知行合一](http://starqiu.github.io/) - starqiu's blog
+- [way2steve](http://www.v2steve.com/) - steve's blog
