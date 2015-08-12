@@ -58,3 +58,4 @@ Are you using Jacman? Enter your site here!
 - [APP开发者](http://www.aswifter.com/) - 分享Android/IOS/Swift开发和互联网内容
 - [知行合一](http://starqiu.github.io/) - starqiu's blog
 - [胖小了个花](http://www.flowerfat.com/) - 个人博客（安卓）
+- [Shawn Du Blog](http://dulingkang.github.io/) - 知识是前进的动力
