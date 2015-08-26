@@ -60,3 +60,4 @@ Are you using Jacman? Enter your site here!
 - [胖小了个花](http://www.flowerfat.com/) - 个人博客（安卓）
 - [Shawn Du Blog](http://dulingkang.github.io/) - 知识是前进的动力
 - [A Tiny Coder's Blog](http://iluhcm.github.io/) - Coding every day.
+- [影乐's Blog](http://www.yingsec.com) - 年轻何惧从头再来
