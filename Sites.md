@@ -62,3 +62,4 @@ Are you using Jacman? Enter your site here!
 - [A Tiny Coder's Blog](http://iluhcm.github.io/) - Coding every day.
 - [影乐's Blog](http://www.yingsec.com) - 年轻何惧从头再来
 - [劝儒乡](http://quanru.github.io/) - 我跟你描述一个灵魂,它拥有不谢的青春。
+- [王雨峰同学吃了一块二向箔](http://www.wangyufeng.org) - 王雨峰的博客
