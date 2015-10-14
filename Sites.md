@@ -64,3 +64,4 @@ Are you using Jacman? Enter your site here!
 - [劝儒乡](http://quanru.github.io/) - 我跟你描述一个灵魂,它拥有不谢的青春。
 - [王雨峰同学吃了一块二向箔](http://www.wangyufeng.org) - 王雨峰的博客
 - [墨坊](http://lyeec.me) - 墨的作坊
+- [HeyJ丶的技术博客](http://blog.hjtxxx.com/) - HeyJ丶
