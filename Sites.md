@@ -67,3 +67,4 @@ Are you using Jacman? Enter your site here!
 - [墨坊](http://lyeec.me) - 墨的作坊
 - [HeyJ丶的技术博客](http://blog.hjtxxx.com/) - HeyJ丶
 - [岁月如歌](http://lovenight.github.io/) - 自古求真皆寂寞，惟挑心灯伴夜霭
+- [Krzer's Blog](http://krzer.com/) - Krzer's Blog
