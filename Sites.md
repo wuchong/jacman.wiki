@@ -68,3 +68,4 @@ Are you using Jacman? Enter your site here!
 - [HeyJ丶的技术博客](http://blog.hjtxxx.com/) - HeyJ丶
 - [岁月如歌](http://lovenight.github.io/) - 自古求真皆寂寞，惟挑心灯伴夜霭
 - [Krzer's Blog](http://krzer.com/) - Krzer's Blog
+- [wyh's 学习记录](http://codewyh.github.io/) - 一个用Java的C++后台工程师
