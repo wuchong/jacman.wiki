@@ -70,3 +70,4 @@ Are you using Jacman? Enter your site here!
 - [Krzer's Blog](http://krzer.com/) - Krzer's Blog
 - [wyh's 学习记录](http://codewyh.github.io/) - 一个用Java的C++后台工程师
 - [Ian Zhang](http://www.ianzhang.cn/) - Ian's Blog
+- [lyyyuna 的小花园](http://www.lyyyuna.com/) - 动静中之动
