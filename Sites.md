@@ -71,3 +71,4 @@ Are you using Jacman? Enter your site here!
 - [wyh's 学习记录](http://codewyh.github.io/) - 一个用Java的C++后台工程师
 - [Ian Zhang](http://www.ianzhang.cn/) - Ian's Blog
 - [lyyyuna 的小花园](http://www.lyyyuna.com/) - 动静中之动
+- [ydc's blog](https://ydc1992.github.io/) - 一日一钱，千日千钱，绳锯木断，水滴石穿
