@@ -1,4 +1,5 @@
 Are you using Jacman? Enter your site here!
+- [xpu.ca](http://xpu.ca) - Just another Github blog
 - [DevotedWife's Yard](http://www.ltang.me/) - Eat,Sleep,and Live. 
 - [ScreamSwing](http://jeffjade.com) - jeffjade's new Blog
 - [Only Gödel](http://kurtpan94.github.io/) - KurtPan94's new blog.
