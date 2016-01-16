@@ -72,3 +72,4 @@ Are you using Jacman? Enter your site here!
 - [Ian Zhang](http://www.ianzhang.cn/) - Ian's Blog
 - [lyyyuna 的小花园](http://www.lyyyuna.com/) - 动静中之动
 - [ydc's blog](https://ydc1992.github.io/) - 一日一钱，千日千钱，绳锯木断，水滴石穿
+- [Zous's blog](http://nimdanoob.github.io/) - Android的编程路程
