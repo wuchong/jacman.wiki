@@ -74,4 +74,4 @@ Are you using Jacman? Enter your site here!
 - [ydc's blog](https://ydc1992.github.io/) - 一日一钱，千日千钱，绳锯木断，水滴石穿
 - [Zous's blog](http://nimdanoob.github.io/) - Android的编程路程
 - [KaKa's blog](http://lipeng1667.github.io/) - 码农成长之路，Life is for sharing
-- [duwei' blog](http://codingwang.github.io/) - duwei's blog
+- [duwei's blog](http://codingwang.github.io/) - duwei's blog
