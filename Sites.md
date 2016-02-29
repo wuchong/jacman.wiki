@@ -77,3 +77,4 @@ Are you using Jacman? Enter your site here!
 - [KaKa's blog](http://lipeng1667.github.io/) - 码农成长之路，Life is for sharing
 - [duwei's blog](http://codingwang.github.io/) - duwei's blog
 - [唐巧的技术博客](http://blog.devtang.com/) - 记录下自己学习的点滴
+- [竹林闲人的博客](http://zeng233.github.io/) - If you work hard, you will be successful!
