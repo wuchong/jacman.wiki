@@ -78,3 +78,4 @@ Are you using Jacman? Enter your site here!
 - [duwei's blog](http://codingwang.github.io/) - duwei's blog
 - [唐巧的技术博客](http://blog.devtang.com/) - 记录下自己学习的点滴
 - [竹林闲人的博客](http://zeng233.github.io/) - If you work hard, you will be successful!
+- [Just My Blog](http://zackzheng.info/) - A Programmer Who Wants To Be A Poet .----尘世间一件迷途小码农
