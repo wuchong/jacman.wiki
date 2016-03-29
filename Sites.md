@@ -81,3 +81,4 @@ Are you using Jacman? Enter your site here!
 - [Just My Blog](http://zackzheng.info/) - A Programmer Who Wants To Be A Poet .----尘世间一件迷途小码农
 - [Tony's blog](http://www.wangtianzhi.cn) - Talk is cheap, show me the code
 - [雷炎的技术博客](http://leiyantianji.github.io/) - 千里之行始于足下
+- [Cielpark](http://imciel.com/) - 记录开发，记录生活
