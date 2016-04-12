@@ -84,3 +84,4 @@ Are you using Jacman? Enter your site here!
 - [Cielpark](http://imciel.com/) - 记录开发，记录生活
 - [芳草地](http://yeshaoting.cn/) - 叶绍亭的博客空间
 - [Orange's Blog](http://www.orangecpp.com/) - 一只小小的程序猿。。。
+- [郑少博的技术博客](http://serazheng.github.io) - 态度决定一切，生命在于奋斗！热爱生活，热爱生命！
