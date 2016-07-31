@@ -90,3 +90,4 @@ Are you using Jacman? Enter your site here!
 - [crossoverJie的个人博客](http://crossovejie.top/) - java程序猿。。
 - [Pytoday's blog](http://pytoday.org) - 生命不息，折腾不止。
 - [yulingtianxia's blog](http://yulingtianxia.com) - 玉令天下的博客
+- [小纵](https://littlezong.github.io) - Live and learn.
