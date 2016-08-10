@@ -15,7 +15,6 @@ Are you using Jacman? Enter your site here!
 - [PegasusWang's Blog](http://ningning.today) - 你的问题主要在于读书不多而想得太多
 - ~~[Just Do IT](http://printf.me)~~
 - [青劲草](http://www.caoqq.net) - 学会记录成长点滴
-- [Vigorass](http://cscao.com) - Learn to record dripping growth
 - [MoqiZhan](http://moqizhan.com) - 人生就是不停的战斗
 - [Think Differently](http://think-diff.me/) - If You Can Think Differently, You Can Act Differently.
 - [Noah's blog](http://www.noahgao.net) - 见证一个正在学习的不太文艺的独立开发者的不断努力
