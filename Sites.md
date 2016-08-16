@@ -1,4 +1,5 @@
 Are you using Jacman? Enter your site here!
+- [idev Notes](http://idevnotes.com) - 记录与分享
 - [WhiteBoard](http://houjp.com) - Do Small Things in a Great Way
 - [snowdream](http://snowdream.github.io/blog/) - Impossible is nothing! 
 - [DevotedWife's Yard](http://www.ltang.me/) - Eat,Sleep,and Live. 
