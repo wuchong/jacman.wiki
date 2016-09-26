@@ -92,3 +92,4 @@ Are you using Jacman? Enter your site here!
 - [yulingtianxia's blog](http://yulingtianxia.com) - 玉令天下的博客
 - [小纵](https://littlezong.github.io) - Live and learn.
 - [Hope](http://tiramisutes.github.io) - Bioinformation.
+- [ewind the Blogger](http://tiramisutes.github.io) - Front End Tech Blog for doodlewind. 
