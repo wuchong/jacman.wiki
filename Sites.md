@@ -93,3 +93,4 @@ Are you using Jacman? Enter your site here!
 - [小纵](https://littlezong.github.io) - Live and learn.
 - [Hope](http://tiramisutes.github.io) - Bioinformation.
 - [ewind the Blogger](http://ewind.us) - Front End Tech Blog for doodlewind. 
+- [snowdream](http://www.snowdream.tech/) - Android Tech Blog.
