@@ -94,3 +94,4 @@ Are you using Jacman? Enter your site here!
 - [Hope](http://tiramisutes.github.io) - Bioinformation.
 - [ewind the Blogger](http://ewind.us) - Front End Tech Blog for doodlewind. 
 - [snowdream](http://www.snowdream.tech/) - Android Tech Blog.
+- [Crackfree's Blog](https://crackfree.github.io/) - 认识世界，了解自己
