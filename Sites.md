@@ -95,4 +95,4 @@ Are you using Jacman? Enter your site here!
 - [ewind the Blogger](http://ewind.us) - Front End Tech Blog for doodlewind. 
 - [snowdream](http://www.snowdream.tech/) - Android Tech Blog.
 - [Crackfree's Blog](https://crackfree.github.io/) - 认识世界，了解自己
-- [爱红旗渠](http://ihongqiqu.com/) - 技术博客，各种折腾
+- **[爱红旗渠](http://ihongqiqu.com/) - 技术博客，各种折腾**
