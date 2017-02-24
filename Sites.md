@@ -97,3 +97,4 @@ Are you using Jacman? Enter your site here!
 - [Crackfree's Blog](https://crackfree.github.io/) - 认识世界，了解自己
 - **[爱红旗渠](http://ihongqiqu.com/) - 技术博客，各种折腾**
 - [李飞阳](https://mmmxcc.cn/) - 李飞阳-PM、Coder、Data mining
+- [Neil's blog](http://tigerneil.github.com) - Deep learning, Reinforcement learning etc.
