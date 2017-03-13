@@ -98,4 +98,4 @@ Are you using Jacman? Enter your site here!
 - **[爱红旗渠](http://ihongqiqu.com/) - 技术博客，各种折腾**
 - [李飞阳](https://mmmxcc.cn/) - 李飞阳-PM、Coder、Data mining
 - [Neil's blog](http://tigerneil.github.com) - Deep learning, Reinforcement learning etc.
-- [swwind's bloge](http://swwind.github.com) - An oier's blog
+- [swwind's bloge](https://swwind.github.io) - An oier's blog
