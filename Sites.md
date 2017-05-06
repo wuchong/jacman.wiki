@@ -101,3 +101,4 @@ Are you using Jacman? Enter your site here!
 - **[swwind's blog](https://swwind.github.io/) - An oier's blog (算法竞赛，欢迎围观)**
 - **[陈序员](http://matthew_chen.coding.me) - Android 开发**
 - [demeiyan的博客](https://demeiyan.github.io/) - demeiyan的博客
+- [Ryoma's blog](http://blog.ryoma.top/) - 万石谷，粒粒积累;千丈布，根根织成
