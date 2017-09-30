@@ -1,4 +1,5 @@
 Are you using Jacman? Enter your site here!
+- [夕阳下的奔跑](http://xintq.net/) - 不积跬步 无以至千里
 - [idev Notes](http://idevnotes.com) - 记录与分享
 - [WhiteBoard](http://houjp.com) - Do Small Things in a Great Way
 - [snowdream](http://snowdream.github.io/blog/) - Impossible is nothing! 
