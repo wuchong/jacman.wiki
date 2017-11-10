@@ -99,7 +99,6 @@ Are you using Jacman? Enter your site here!
 - **[爱红旗渠](http://ihongqiqu.com/) - 技术博客，各种折腾**
 - [李飞阳](https://mmmxcc.cn/) - 李飞阳-PM、Coder、Data mining
 - [Neil's blog](http://tigerneil.github.com) - Deep learning, Reinforcement learning etc.
-- **[swwind's blog](https://swwind.github.io/) - An oier's blog (算法竞赛，欢迎围观)**
 - **[陈序员](http://matthew_chen.coding.me) - Android 开发**
 - [demeiyan的博客](https://demeiyan.github.io/) - demeiyan的博客
 - [Ryoma's blog](http://blog.ryoma.top/) - 万石谷，粒粒积累;千丈布，根根织成
