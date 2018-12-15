@@ -1,1 +1,0 @@
-GTUIF's BLOG-ACM
