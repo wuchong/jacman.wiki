@@ -96,7 +96,7 @@ Are you using Jacman? Enter your site here!
 - [ewind the Blogger](http://ewind.us) - Front End Tech Blog for doodlewind. 
 - [snowdream](http://www.snowdream.tech/) - Android Tech Blog.
 - [Crackfree's Blog](https://crackfree.github.io/) - 认识世界，了解自己
-- **[爱红旗渠](http://ihongqiqu.com/) - 技术博客，各种折腾**
+- **[爱红旗渠](https://94275.cn/) - 技术博客，各种折腾**
 - [李飞阳](https://mmmxcc.cn/) - 李飞阳-PM、Coder、Data mining
 - [Neil's blog](http://tigerneil.github.com) - Deep learning, Reinforcement learning etc.
 - **[陈序员](http://matthew_chen.coding.me) - Android 开发**
